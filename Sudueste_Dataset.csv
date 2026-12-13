@@ -1,0 +1,31 @@
+id,section,ai_freq,ai_freq_n,ai_purpose,ai_explain,ai_explain_n,ai_verify,ai_verify_n,try_first,try_first_n,conf_concepts,conf_solve,conf_assess,attendance,class_standing,prelim,midterm,grade,purpose_solve,purpose_summarize,purpose_understand,confidence
+251,G,Often,4,practice,Very often,5,Sometimes,3,Very often,5,7,5,6,100.0,76.21,46.67,21.25,56,0,0,0,6.0
+282,H,Very often,5,solve,Very often,5,Very often,5,Often,4,7,7,7,100.0,93.35,64.44,60.0,78,1,0,0,7.0
+238,F,Sometimes,3,solve,Sometimes,3,Very often,5,Often,4,9,9,9,86.0,89.07,72.0,59.0,78,1,0,0,9.0
+216,F,Sometimes,3,practice,Rarely,2,Often,4,Often,4,8,9,8,100.0,99.17,94.0,98.0,98,0,0,0,8.333333333333334
+205,F,Sometimes,3,practice,Rarely,2,Never,1,Often,4,9,9,9,100.0,89.37,78.0,88.0,88,0,0,0,9.0
+264,G,Often,4,understand,Often,4,Rarely,2,Sometimes,3,8,7,7,100.0,88.59,31.11,22.5,60,0,0,1,7.333333333333333
+78,B,Often,4,practice,Often,4,Sometimes,3,Very often,5,7,8,7,100.0,92.35,77.0,68.0,82,0,0,0,7.333333333333333
+175,E,Often,4,solve,Very often,5,Often,4,Sometimes,3,9,9,9,100.0,96.73,92.0,89.0,94,1,0,0,9.0
+7,A,Often,4,practice,Very often,5,Often,4,Often,4,8,7,7,90.0,90.59,72.0,80.0,84,0,0,0,7.333333333333333
+10,A,Sometimes,3,summarize,Rarely,2,Sometimes,3,Often,4,8,8,8,100.0,95.5,95.0,61.0,84,0,1,0,8.0
+103,C,Sometimes,3,summarize,Often,4,Sometimes,3,Often,4,8,5,7,100.0,92.5,88.0,52.0,80,0,1,0,6.666666666666667
+147,D,Sometimes,3,understand,Sometimes,3,Sometimes,3,Sometimes,3,10,10,10,92.31,87.21,77.0,52.0,76,0,0,1,10.0
+113,C,Sometimes,3,solve,Often,4,Often,4,Sometimes,3,7,6,6,100.0,86.92,80.0,52.0,76,1,0,0,6.333333333333333
+66,B,Rarely,2,understand,Rarely,2,Often,4,Often,4,5,5,7,100.0,87.59,65.0,40.0,70,0,0,1,5.666666666666667
+152,D,Often,4,summarize,Often,4,Sometimes,3,Sometimes,3,6,6,6,100.0,96.37,74.0,49.0,78,0,1,0,6.0
+275,G,Often,4,understand,Often,4,Often,4,Sometimes,3,6,5,6,51.43,55.56,17.78,15.0,44,0,0,1,5.666666666666667
+300,H,Often,4,solve,Often,4,Often,4,Often,4,6,5,7,100.0,74.65,51.11,37.65,60,1,0,0,6.0
+19,A,Sometimes,3,summarize,Often,4,Rarely,2,Often,4,9,8,8,100.0,98.81,80.0,79.0,88,0,1,0,8.333333333333334
+50,B,Often,4,summarize,Often,4,Often,4,Sometimes,3,7,7,7,90.91,80.79,78.0,68.0,76,0,1,0,7.0
+14,A,Often,4,summarize,Often,4,Often,4,Sometimes,3,8,8,8,100.0,96.87,90.0,69.0,86,0,1,0,8.0
+235,F,Often,4,summarize,Very often,5,Very often,5,Sometimes,3,9,9,10,82.0,87.34,68.0,70.0,80,0,1,0,9.333333333333334
+303,H,Rarely,2,practice,Sometimes,3,Never,1,Sometimes,3,7,7,7,94.29,95.82,46.67,31.76,66,0,0,0,7.0
+268,G,Sometimes,3,solve,Sometimes,3,Rarely,2,Often,4,7,5,7,100.0,82.73,24.44,13.75,54,1,0,0,6.333333333333333
+128,D,Rarely,2,summarize,Sometimes,3,Sometimes,3,Sometimes,3,5,5,5,100.0,85.57,67.0,51.0,72,0,1,0,5.0
+164,E,Very often,5,practice,Very often,5,Very often,5,Rarely,2,10,10,10,100.0,92.14,54.0,81.0,84,0,0,0,10.0
+104,C,Very often,5,understand,Very often,5,Very often,5,Often,4,10,8,10,96.92,96.5,93.0,87.0,94,0,0,1,9.333333333333334
+176,E,Sometimes,3,practice,Sometimes,3,Very often,5,Very often,5,9,6,8,87.27,86.85,84.0,95.0,88,0,0,0,7.666666666666667
+262,G,Very often,5,solve,Very often,5,Often,4,Often,4,7,7,7,71.43,85.51,37.78,22.5,60,1,0,0,7.0
+93,C,Often,4,solve,Often,4,Sometimes,3,Sometimes,3,6,5,5,100.0,92.72,83.0,79.0,88,1,0,0,5.333333333333333
+179,E,Sometimes,3,understand,Very often,5,Sometimes,3,Very often,5,8,9,8,87.27,92.55,92.0,98.0,94,0,0,1,8.333333333333334
